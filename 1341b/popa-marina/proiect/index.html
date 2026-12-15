@@ -1,16 +1,46 @@
 <!DOCTYPE html>
 <html lang="ro">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Proiect final - Popa Marina-Ioana GRUPA 1341</title>
-  </head>
-  <body>
-    <h1>Proiect PAW 2026-2027 - Popa Marina-Ioana grupa 1341</h1>
+<head>
+    <meta charset="UTF-8">
+    <title>Ateliere STEAM - Acasă</title>
+    <link id="stilPagina" rel="stylesheet" href="css/stil1.css">
+</head>
+<body>
+    <div id="antet">
+        <h1>Ateliere STEAM pentru elevi</h1>
+        <p>Bine ați venit pe site-ul orelor de robotică!</p>
+        <button type="button" onclick="schimbaStil()">Schimbă tema</button>
+        <button type="button" onclick="schimbaFundalMain()">Schimbă fundalul</button>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html" class="activ">Acasă</a></li>
+            <li><a href="pagina1.html">Activități</a></li>
+            <li><a href="pagina2.html">Orar</a></li>
+            <li><a href="pagina3.html">Materiale</a></li>
+        </ul>
+    </nav>
+    <div id="main">
+        <img src="img/logo.png" alt="Logo" width="80">
 
-    <a href="pagina1.html/">Pagina1</a>
+        <p>
+            Aici găsiți activitățile de robotică și logică pe care le fac cu copiii la cursuri, 
+            programul orelor și o listă cu materialele necesare.
+        </p>
 
-    <a href="pagina2.html/">Pagina2</a>
+        <img src="img/robot-animat.png" alt="Robot" class="animata">
 
-    <a href="pagina3.html/">Pagina3</a>
-  </body>
+        <p>Site-uri utile pentru ore:</p>
+        <ul>
+            <li><a href="https://ozobot.com" target="_blank">Ozobot</a></li>
+            <li><a href="https://education.lego.com" target="_blank">LEGO Education</a></li>
+            <li><a href="https://scratch.mit.edu" target="_blank">Scratch</a></li>
+        </ul>
+    </div>
+
+    <footer>
+        Copyright FSA gr. 1341b 2026-2027 - Popa Marina-Ioana
+    </footer>
+    <script src="js/scripturi.js"></script>
+</body>
 </html>
