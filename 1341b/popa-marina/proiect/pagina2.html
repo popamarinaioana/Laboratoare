@@ -1,1 +1,79 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Ateliere STEAM - Orar</title>
+    <link id="stilPagina" rel="stylesheet" href="css/stil1.css">
+</head>
+<body>
 
+    <div id="antet">
+        <h1>Ateliere STEAM pentru elevi</h1>
+        <p>Programul săptămânal al orelor pe grupe</p>
+        <button type="button" onclick="schimbaStil()">Schimbă tema</button>
+        <button type="button" onclick="schimbaFundalMain()">Schimbă fundalul</button>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="pagina1.html">Activități</a></li>
+            <li><a href="pagina2.html" class="activ">Orar</a></li>
+            <li><a href="pagina3.html">Materiale</a></li>
+        </ul>
+    </nav>
+
+    <div id="main">
+        <h2>Organizarea pe grupe</h2>
+        <p>
+            Împărțim elevii în două categorii principale, astfel încât fiecare grupă să lucreze în ritmul ei 
+            și cu materiale potrivite.
+        </p>
+
+        <h3>Orarul săptămânal</h3>
+        <p>Mai jos este programul atelierelor:</p>
+
+        <table id="tabelOrar">
+            <tr>
+                <th>Grupa</th>
+                <th>Ziua</th>
+                <th>Activitatea</th>
+                <th>Durata</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Preșcolari (5–6 ani)</td>
+                <td>Luni</td>
+                <td>Jocuri trasee cu culori</td>
+                <td>45 min</td>
+            </tr>
+            <tr>
+                <td>Miercuri</td>
+                <td>Construcții simple</td>
+                <td>45 min</td>
+            </tr>
+            <tr>
+                <td rowspan="3">Școlari (7–11 ani)</td>
+                <td>Marți</td>
+                <td>Programare cu blocuri</td>
+                <td>60 min</td>
+            </tr>
+            <tr>
+                <td>Joi</td>
+                <td>Electronica aplicată</td>
+                <td>60 min</td>
+            </tr>
+            <tr>
+                <td>Vineri</td>
+                <td>Proiect liber în echipă</td>
+                <td>60 min</td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        Copyright FSA gr. 1341b 2026-2027 - Popa Marina
+    </footer>
+
+    <script src="js/scripturi.js"></script>
+</body>
+</html>
