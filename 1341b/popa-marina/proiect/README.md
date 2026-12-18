@@ -9,6 +9,10 @@ Am ales două subiecte legate direct de activitatea mea de zi cu zi la cursurile
  
  
 3. Sectiuni A-D
-4. Evenimentul ales la C
+   SECTIUNEA A
+Am făcut toate cele patru pagini ale site-ului (`index.html`, `pagina1.html`, `pagina2.html` și `pagina3.html`) cu același antet, meniu, secțiune principală și footer, și am pus pozele în folderul `img/`. Problema întâlnită a fost că la început pozele nu apăreau pe pagină pentru că le pusesem direct lângă `index.html`, nu în folderul `img/`, iar poza animată era foarte mare fără CSS și logo-ul avea altă extensie (`.jpg` în loc de `.png`). Am rezolvat creând folderul `img/`, mutând toate pozele acolo și corectând numele fișierului în `logo.jpg`.
+ 
+
+5. Evenimentul ales la C
 4.Declaratia de utilizare a instrumentelor AI 
 
