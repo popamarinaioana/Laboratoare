@@ -11,7 +11,8 @@ Am ales două subiecte legate direct de activitatea mea de zi cu zi la cursurile
 3. Sectiuni A-D
    SECTIUNEA A
 Am făcut toate cele patru pagini ale site-ului (`index.html`, `pagina1.html`, `pagina2.html` și `pagina3.html`) cu același antet, meniu, secțiune principală și footer, și am pus pozele în folderul `img/`. Problema întâlnită a fost că la început pozele nu apăreau pe pagină pentru că le pusesem direct lângă `index.html`, nu în folderul `img/`, iar poza animată era foarte mare fără CSS și logo-ul avea altă extensie (`.jpg` în loc de `.png`). Am rezolvat creând folderul `img/`, mutând toate pozele acolo și corectând numele fișierului în `logo.jpg`.
- 
+  SECTIUNEA B
+Am creat cele două fișiere de stil în folderul `css/`: `stil1.css` și `stil2.css` , cu culorile variantei V1, meniul, chenare la poze, animația cu `@keyframes` pentru roboțel și tabelele centrate. Problema întâlnită a fost că la început nu se aplicau culorile pentru că pusesem fișierele direct lângă `index.html` în loc de folderul `css/`. Am rezolvat mutând ambele fișiere în folderul `css/`.
 
 5. Evenimentul ales la C
 4.Declaratia de utilizare a instrumentelor AI 
