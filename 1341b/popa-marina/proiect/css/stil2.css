@@ -1,0 +1,136 @@
+/* Setari pagina */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, sans-serif;
+    color: #081766;
+    background-color: #DDE3FD;
+}
+
+/*Antetul-Culoarea 1 (#183BF0) */
+#antet {
+    background-color: #183BF0;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+#antet h1 {
+    margin: 0 0 10px 0;
+}
+
+#antet button {
+    margin: 5px;
+    padding: 8px 14px;
+    background-color: #DDE3FD;
+    color: #0A2299;
+    border: 2px solid #0A2299;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#antet button:hover {
+    background-color: #798EF6;
+    color: #ffffff;
+}
+
+/*Meniul de navigare-Culoarea 2 (#DDE3FD) */
+nav {
+    background-color: #DDE3FD;
+    padding: 12px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 8px;
+}
+
+nav ul li a {
+    display: inline-block;
+    padding: 8px 16px;
+    text-decoration: none;
+    background-color: #183BF0;
+    color: #ffffff;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #798EF6;
+    color: #0A2299;
+}
+
+nav ul li a.activ {
+    background-color: #0A2299;
+    color: #DDE3FD;
+    border: 2px solid #183BF0;
+}
+
+/*Sectiunea principala-Culoarea 3 (#798EF6) */
+#main {
+    background-color: #798EF6;
+    padding: 25px;
+    min-height: 400px;
+}
+
+/* Imagini-chenar de 10px cu culoarea 2 (#DDE3FD) */
+img {
+    border: 10px solid #DDE3FD;
+    border-radius: 4px;
+    margin: 10px 5px;
+}
+
+/* Animatia V1: 25% latime, 4 pasi, cate 1 pas pe secunda */
+@keyframes miscareV1 {
+    0%   { margin-left: 0%; }
+    25%  { margin-left: 25%; }
+    50%  { margin-left: 50%; }
+    75%  { margin-left: 25%; }
+    100% { margin-left: 0%; }
+}
+
+.animata {
+    width: 25%;
+    display: block;
+    animation: miscareV1 4s infinite linear;
+}
+
+/* Tabele V1: 80% centrat */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #0A2299;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #0A2299;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #DDE3FD;
+}
+
+/* 4. Footer - Culoarea 4 (#0A2299) */
+footer {
+    background-color: #0A2299;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
