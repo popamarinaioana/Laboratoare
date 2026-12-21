@@ -14,6 +14,10 @@ Am făcut toate cele patru pagini ale site-ului (`index.html`, `pagina1.html`, `
   SECTIUNEA B
 Am creat cele două fișiere de stil în folderul `css/`: `stil1.css` și `stil2.css` , cu culorile variantei V1, meniul, chenare la poze, animația cu `@keyframes` pentru roboțel și tabelele centrate. Problema întâlnită a fost că la început nu se aplicau culorile pentru că pusesem fișierele direct lângă `index.html` în loc de folderul `css/`. Am rezolvat mutând ambele fișiere în folderul `css/`.
 
+  SECTIUNEA C
+ Am adăugat două butoane în antet: unul schimbă site-ul din verde în albastru și ține minte ce am ales, iar celălalt schimbă culoarea din spatele textului, alternativ între două culori. Când pun mouse-ul pe poze, se fac alb-negru, iar când îl iau, se fac iar color.
+
 5. Evenimentul ales la C
+Pe pagina cu orarul, când dau click pe titlul „Orarul săptămânal”, apar două propoziții noi: una deasupra tabelului și una dedesubt. Dacă mai dau click o dată, nu se mai adaugă nimic.
 4.Declaratia de utilizare a instrumentelor AI 
 
