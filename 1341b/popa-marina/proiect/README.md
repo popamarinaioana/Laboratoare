@@ -15,9 +15,13 @@ Am făcut toate cele patru pagini ale site-ului (`index.html`, `pagina1.html`, `
 Am creat cele două fișiere de stil în folderul `css/`: `stil1.css` și `stil2.css` , cu culorile variantei V1, meniul, chenare la poze, animația cu `@keyframes` pentru roboțel și tabelele centrate. Problema întâlnită a fost că la început nu se aplicau culorile pentru că pusesem fișierele direct lângă `index.html` în loc de folderul `css/`. Am rezolvat mutând ambele fișiere în folderul `css/`.
 
   SECTIUNEA C
- Am adăugat două butoane în antet: unul schimbă site-ul din verde în albastru și ține minte ce am ales, iar celălalt schimbă culoarea din spatele textului, alternativ între două culori. Când pun mouse-ul pe poze, se fac alb-negru, iar când îl iau, se fac iar color.
+Am adăugat două butoane în antet: unul schimbă site-ul din verde în albastru și ține minte ce am ales, iar celălalt schimbă culoarea din spatele textului, alternativ între două culori. Când pun mouse-ul pe poze, se fac alb-negru, iar când îl iau, se fac iar color.
+
+ SECTIUNEA D
+Pe pagina cu materialele am făcut o mică aplicație care merge doar după ce mă înregistrez și mă autentific cu nume și parolă (datele se salvează în `localStorage`). După ce intru pagina încarcă automat 8 materiale din fișierul `date/date.json` și le pune într-un tabel. Pot să adaug materiale noi, să le modific sau să le șterg (cu mesaj de confirmare) iar la final văd și totalul prețurilor. Formularul nu mă lasă să am câmpuri goale sau să pun un preț greșit trebuie să fie mai mare ca 0 și cu cel mult două zecimale. Am pus și căutare după nume, filtrare după categorie, sortare și un buton care readuce lista inițială de pe server.
 
 5. Evenimentul ales la C
 Pe pagina cu orarul, când dau click pe titlul „Orarul săptămânal”, apar două propoziții noi: una deasupra tabelului și una dedesubt. Dacă mai dau click o dată, nu se mai adaugă nimic.
-4.Declaratia de utilizare a instrumentelor AI 
 
+4.Declaratia de utilizare a instrumentelor AI 
+Am folosit un asistent AI (Gemini) pentru a mă ajuta să verific codul, să repar erorile care au apărut. Am testat personal toate paginile și funcționalitățile proiectului.
