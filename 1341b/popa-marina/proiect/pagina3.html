@@ -24,70 +24,96 @@
     </nav>
 
     <div id="main">
-        <h2>Lista de materiale și prețuri</h2>
-        <p>Adaugă, editează sau filtrează materialele folosite la atelierele de robotică.</p>
-        <form id="formularMaterial">
-            <input type="hidden" id="indexEditare" value="-1">
+        <div id="zonaAutentificare">
+            <h2>Autentificare</h2>
+            <p>Înregistrează-te sau autentifică-te pentru a vedea și edita lista de materiale.</p>
+            <label for="authNume">Nume utilizator:</label>
+            <input type="text" id="authNume" placeholder="ex. marina">
 
-            <label for="numeMaterial">Denumire material:</label>
-            <input type="text" id="numeMaterial" placeholder="ex. Set carioci Ozobot">
+            <label for="authParola">Parolă:</label>
+            <input type="password" id="authParola" placeholder="Parola...">
 
-            <label for="categorieMaterial">Categorie:</label>
-            <select id="categorieMaterial">
-                <option value="Roboței">Roboței</option>
-                <option value="Papetărie">Papetărie</option>
-                <option value="Construcții">Construcții</option>
-                <option value="Electronică">Electronică</option>
-            </select>
-            <label for="pretMaterial">Preț (lei):</label>
-            <input type="number" id="pretMaterial" step="0.01" min="0.01" placeholder="ex. 45.50">
-
-            <button type="submit" id="btnSalveaza">Adaugă material</button>
-            <button type="button" onclick="reseteazaFormular()">Anulează</button>
-        </form>
-        <p id="mesajApp"></p>
-
-        <hr>
-        <div>
-            <label for="cautareNume">Caută după nume:</label>
-            <input type="text" id="cautareNume" onkeyup="afiseazaMateriale()" placeholder="Scrie numele...">
-
-            <label for="filtruCategorie">Filtrează categorie:</label>
-            <select id="filtruCategorie" onchange="afiseazaMateriale()">
-                <option value="Toate">Toate categoriile</option>
-                <option value="Roboței">Roboței</option>
-                <option value="Papetărie">Papetărie</option>
-                <option value="Construcții">Construcții</option>
-                <option value="Electronică">Electronică</option>
-            </select>
-
-            <label for="sortareDupa">Sortează:</label>
-            <select id="sortareDupa" onchange="afiseazaMateriale()">
-                <option value="implicit">Ordinea adăugării</option>
-                <option value="pretCresc">Preț crescător</option>
-                <option value="pretDesc">Preț descrescător</option>
-                <option value="numeAZ">Nume (A - Z)</option>
-            </select>
+            <button type="button" onclick="inregistrare()">Înregistrare</button>
+            <button type="button" onclick="autentificare()">Autentificare</button>
+            <p id="mesajAuth"></p>
         </div>
-        <table id="tabelMateriale">
-            <thead>
-                <tr>
-                    <th>Nr.</th>
-                    <th>Denumire material</th>
-                    <th>Categorie</th>
-                    <th>Preț (lei)</th>
-                    <th>Acțiuni</th>
-                </tr>
-            </thead>
-            <tbody id="corpTabelMateriale">
-            </tbody>
-            <tfoot>
-                <tr>
-                    <td colspan="3"><strong>Total preț materiale afișate:</strong></td>
-                    <td colspan="2"><strong id="totalPret">0.00 lei</strong></td>
-                </tr>
-            </tfoot>
-        </table>
+
+        <div id="zonaGestiune" style="display: none;">
+            <p id="mesajBunVenit"></p>
+            <h2>Lista de materiale și prețuri</h2>
+            <p>Adaugă, editează sau filtrează materialele folosite la atelierele de robotică.</p>
+
+            <form id="formularMaterial" onsubmit="salveazaMaterial(event)">
+                <input type="hidden" id="indexEditare" value="-1">
+
+                <label for="codMaterial">Cod:</label>
+                <input type="text" id="codMaterial" placeholder="ex. M09">
+
+                <label for="numeMaterial">Denumire material:</label>
+                <input type="text" id="numeMaterial" placeholder="ex. Set carioci Ozobot">
+
+                <label for="categorieMaterial">Categorie:</label>
+                <select id="categorieMaterial">
+                    <option value="Roboței">Roboței</option>
+                    <option value="Papetărie">Papetărie</option>
+                    <option value="Construcții">Construcții</option>
+                    <option value="Electronică">Electronică</option>
+                </select>
+
+                <label for="pretMaterial">Preț (lei):</label>
+                <input type="number" id="pretMaterial" step="0.01" placeholder="ex. 45.50">
+
+                <button type="submit" id="btnSalveaza">Adaugă material</button>
+                <button type="button" onclick="reseteazaFormular()">Anulează</button>
+            </form>
+            <p id="mesajApp"></p>
+
+            <hr>
+            <div>
+                <label for="cautareNume">Caută după nume:</label>
+                <input type="text" id="cautareNume" onkeyup="afiseazaMateriale()" placeholder="Scrie numele...">
+
+                <label for="filtruCategorie">Filtrează categorie:</label>
+                <select id="filtruCategorie" onchange="afiseazaMateriale()">
+                    <option value="Toate">Toate categoriile</option>
+                    <option value="Roboței">Roboței</option>
+                    <option value="Papetărie">Papetărie</option>
+                    <option value="Construcții">Construcții</option>
+                    <option value="Electronică">Electronică</option>
+                </select>
+
+                <label for="sortareDupa">Sortează:</label>
+                <select id="sortareDupa" onchange="afiseazaMateriale()">
+                    <option value="implicit">Ordinea adăugării</option>
+                    <option value="pretCresc">Preț crescător</option>
+                    <option value="pretDesc">Preț descrescător</option>
+                    <option value="numeAZ">Nume (A - Z)</option>
+                </select>
+
+                <button type="button" onclick="reincarcaDePeServer()">Reîncarcă de pe server</button>
+            </div>
+
+            <table id="tabelMateriale">
+                <thead>
+                    <tr>
+                        <th>Nr.</th>
+                        <th>Cod</th>
+                        <th>Denumire material</th>
+                        <th>Categorie</th>
+                        <th>Preț (lei)</th>
+                        <th>Acțiuni</th>
+                    </tr>
+                </thead>
+                <tbody id="corpTabelMateriale">
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4"><strong>Total preț materiale afișate:</strong></td>
+                        <td colspan="2"><strong id="totalPret">0.00 lei</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
     </div>
 
     <footer>
