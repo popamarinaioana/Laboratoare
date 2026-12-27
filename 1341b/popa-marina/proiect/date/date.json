@@ -1,0 +1,10 @@
+[
+    { "cod": "M01", "nume": "Roboțel Ozobot Bit", "categorie": "Roboței", "pret": 350.00 },
+    { "cod": "M02", "nume": "Set carioci colorate", "categorie": "Papetărie", "pret": 45.50 },
+    { "cod": "M03", "nume": "Top coli albe A3", "categorie": "Papetărie", "pret": 32.00 },
+    { "cod": "M04", "nume": "Kit construcție poduri", "categorie": "Construcții", "pret": 185.99 },
+    { "cod": "M05", "nume": "Placă breadboard mică", "categorie": "Electronică", "pret": 18.50 },
+    { "cod": "M06", "nume": "Set LED-uri și rezistențe", "categorie": "Electronică", "pret": 29.90 },
+    { "cod": "M07", "nume": "Kit roți și axe LEGO", "categorie": "Construcții", "pret": 120.00 },
+    { "cod": "M08", "nume": "Roboțel Codey Rocky", "categorie": "Roboței", "pret": 549.99 }
+]
